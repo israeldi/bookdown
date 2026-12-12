@@ -1,6 +1,7 @@
 --- 
 title: "Projects and Coursework"
 author: "Israel Diego"
+lang: en
 date: "`r Sys.Date()`"
 github-repo: "israeldi"
 cover-image: "_bookdown_files/profile_pic.png"
