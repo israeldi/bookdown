@@ -271,7 +271,7 @@ plot_data =<span class="st"> </span><span class="kw">data.frame</span>(x_axis, y
 <span class="st">  </span><span class="kw">ggtitle</span>(<span class="st">&#39;Simulated Portfolio Returns in 30 days&#39;</span>)<span class="op">+</span>
 <span class="st">  </span><span class="kw">theme_bw</span>() <span class="op">+</span>
 <span class="st">  </span><span class="kw">theme</span>(<span class="dt">plot.title =</span> <span class="kw">element_text</span>(<span class="dt">hjust =</span> <span class="fl">0.5</span>))</code></pre>
-<p><img src="bookdown_files/figure-html/R_version_c7-1.png" width="672" /></p>
+<p><img src="bookdown_files/figure-html/R_version_c7-1.png" alt="R simulation of 30-day portfolio returns. Red paths fan out on both sides of zero, reaching roughly −26% to 30% by day 30." width="672" /></p>
 <p>Get some useful statistics through the results we get</p>
 <pre class="sourceCode r"><code class="sourceCode r"><span class="co"># Porfolio Returns statistics on the 30th day.</span>
 Avg_Portfolio_Returns =<span class="st"> </span><span class="kw">mean</span>(portfolio_Returns_<span class="dv">30</span>_m[<span class="dv">30</span>,]<span class="op">-</span><span class="dv">1</span>)
@@ -327,7 +327,7 @@ end</code></pre>
 <span class="kw">title</span>(<span class="st">&#39;Simulated Portfolio Returns in 30 days&#39;</span>, <span class="st">&#39;fontsize&#39;</span>, <span class="dv">16</span>)
 <span class="kw">xlabel</span>(<span class="st">&#39;Days&#39;</span>,<span class="st">&#39;fontsize&#39;</span>,<span class="dv">16</span>)
 <span class="kw">ylabel</span>(<span class="st">&#39;Portfolio Returns&#39;</span>,<span class="st">&#39;fontsize&#39;</span>,<span class="dv">16</span>)</code></pre>
-<p><img src="Stats506/matlab_pics/ThirtyDay_Returns_Matlab_MC.png" /><!-- -->
+<p><img src="Stats506/matlab_pics/ThirtyDay_Returns_Matlab_MC.png" alt="MATLAB simulation of 30-day portfolio returns. Blue paths fan out on both sides of zero, reaching roughly −21% to 28% by day 30." /><!-- -->
 Finally, we want to get some useful statistics:</p>
 <pre class="sourceCode r"><code class="sourceCode r">% Calculate some statistics <span class="cf">for</span> our simulated portfolio returns
 averagePortfolioReturns =<span class="st"> </span><span class="kw">mean</span>(<span class="kw">portfolio30DayReturn_m</span>(end,<span class="op">:</span>) <span class="op">-</span><span class="st"> </span><span class="dv">1</span>);
@@ -337,7 +337,7 @@ medianPortfolioReturns =<span class="st"> </span><span class="kw">median</span>(
 <span class="op">% Construct a 95%</span><span class="st"> </span>Confidential Interval <span class="cf">for</span> average returns
 
 average_CI =<span class="st"> </span><span class="kw">quantile</span>(<span class="kw">portfolio30DayReturn_m</span>(end,<span class="op">:</span>) <span class="op">-</span><span class="st"> </span><span class="dv">1</span>, [<span class="fl">0.025</span>, <span class="fl">0.975</span>]);</code></pre>
-<p><img src="Stats506/matlab_pics/Matlab_Simulation_Stats.png" width="400px" /></p>
+<p><img src="Stats506/matlab_pics/Matlab_Simulation_Stats.png" alt="MATLAB day-30 returns: mean 0.08%, standard deviation 8.78%, median −0.26%, and 95% interval from −16.35% to 18.45%." width="400px" /></p>
 </div>
 <div id="python" class="section level3">
 <h3><span class="header-section-number">2.3.3</span> Python</h3>
@@ -380,7 +380,7 @@ portf_returns_<span class="dv">30</span>_m =<span class="st"> </span><span class
 <span class="kw">plt.xlabel</span>(<span class="st">&#39;Days&#39;</span>)
 <span class="kw">plt.title</span>(<span class="st">&#39;Simulated Portfolio Returns in 30 days&#39;</span>)
 <span class="kw">plt.show</span>()</code></pre>
-<p><img src="Stats506/python_pics/Portf_returns_py.png" /><!-- -->
+<p><img src="Stats506/python_pics/Portf_returns_py.png" alt="Python simulation of 30-day cumulative portfolio values. Paths fan out from around 1 to roughly 0.75 through 1.31." /><!-- -->
 Finally, we want to get some useful statistics:</p>
 <pre class="sourceCode r"><code class="sourceCode r"><span class="co"># Porfolio Returns statistics on the 30th day</span>
 Avg_portf_returns =<span class="st"> </span><span class="kw">np.mean</span>(portf_returns_<span class="dv">30</span>_m[<span class="dv">29</span>,<span class="op">:</span>]<span class="op">-</span><span class="dv">1</span>)
@@ -389,11 +389,11 @@ Median_portf_returns =<span class="st"> </span><span class="kw">np.median</span>
 <span class="kw">print</span>(Avg_portf_returns)
 <span class="kw">print</span>(SD_portf_returns)
 <span class="kw">print</span>(Median_portf_returns)</code></pre>
-<p><img src="Stats506/python_pics/avgsdmedian.png" width="200px" /></p>
+<p><img src="Stats506/python_pics/avgsdmedian.png" alt="Python day-30 returns: mean 0.46%, standard deviation 8.34%, and median 0.02%." width="200px" /></p>
 <pre class="sourceCode r"><code class="sourceCode r"><span class="co"># construct CI for average</span>
 Avg_CI =<span class="st"> </span><span class="kw">np.quantile</span>(portf_returns_<span class="dv">30</span>_m[<span class="dv">29</span>,<span class="op">:</span>]<span class="op">-</span><span class="dv">1</span>,<span class="kw">np.array</span>([<span class="fl">0.025</span>,<span class="fl">0.975</span>]))
 <span class="kw">print</span>(Avg_CI)</code></pre>
-<p><img src="Stats506/python_pics/CI.png" width="200px" /></p>
+<p><img src="Stats506/python_pics/CI.png" alt="Python 95% interval for simulated day-30 portfolio returns: −15.44% to 18.60%." width="200px" /></p>
 </div>
 </div>
 <div id="results" class="section level2">

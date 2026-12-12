@@ -107,7 +107,7 @@ for (i in 1:mc_rep) {
 }
 ```
 Visualising the result ( Simulated Portfolio Returns in 30 days)
-```{r R_version_c7, warning=FALSE, message=FALSE}
+```{r R_version_c7, warning=FALSE, message=FALSE, fig.alt="R simulation of 30-day portfolio returns. Red paths fan out on both sides of zero, reaching roughly −26% to 30% by day 30."}
 # Visualising result
 x_axis = rep(1:training_days, mc_rep)
 y_axis = as.vector(portfolio_Returns_30_m-1)
@@ -185,7 +185,7 @@ title('Simulated Portfolio Returns in 30 days', 'fontsize', 16)
 xlabel('Days','fontsize',16)
 ylabel('Portfolio Returns','fontsize',16)
 ```
-```{r matlab_pic1, echo=FALSE}
+```{r matlab_pic1, echo=FALSE, fig.alt="MATLAB simulation of 30-day portfolio returns. Blue paths fan out on both sides of zero, reaching roughly −21% to 28% by day 30."}
 knitr::include_graphics('./Stats506/matlab_pics/ThirtyDay_Returns_Matlab_MC.png')
 ```
 Finally, we want to get some useful statistics:
@@ -199,7 +199,7 @@ medianPortfolioReturns = median(portfolio30DayReturn_m(end,:) - 1);
 
 average_CI = quantile(portfolio30DayReturn_m(end,:) - 1, [0.025, 0.975]);
 ```
-```{r matlab_pic2, echo=FALSE,out.width='400px'}
+```{r matlab_pic2, echo=FALSE,out.width='400px', fig.alt="MATLAB day-30 returns: mean 0.08%, standard deviation 8.78%, median −0.26%, and 95% interval from −16.35% to 18.45%."}
 knitr::include_graphics('./Stats506/matlab_pics/Matlab_Simulation_Stats.png')
 ```
 
@@ -259,7 +259,7 @@ plt.xlabel('Days')
 plt.title('Simulated Portfolio Returns in 30 days')
 plt.show()
 ```
-```{r pic1, echo=FALSE}
+```{r pic1, echo=FALSE, fig.alt="Python simulation of 30-day cumulative portfolio values. Paths fan out from around 1 to roughly 0.75 through 1.31."}
 knitr::include_graphics('./Stats506/Python_pics/Portf_returns_py.png')
 ```
 Finally, we want to get some useful statistics:
@@ -272,7 +272,7 @@ print(Avg_portf_returns)
 print(SD_portf_returns)
 print(Median_portf_returns)
 ```
-```{r pic2, echo=FALSE,out.width='200px'}
+```{r pic2, echo=FALSE,out.width='200px', fig.alt="Python day-30 returns: mean 0.46%, standard deviation 8.34%, and median 0.02%."}
 knitr::include_graphics('./Stats506/Python_pics/avgsdmedian.png')
 ```
 ```{r chunk10, warning=FALSE, message=FALSE, eval=FALSE}
@@ -280,7 +280,7 @@ knitr::include_graphics('./Stats506/Python_pics/avgsdmedian.png')
 Avg_CI = np.quantile(portf_returns_30_m[29,:]-1,np.array([0.025,0.975]))
 print(Avg_CI)
 ```
-```{r pic3, echo=FALSE,out.width='200px'}
+```{r pic3, echo=FALSE,out.width='200px', fig.alt="Python 95% interval for simulated day-30 portfolio returns: −15.44% to 18.60%."}
 knitr::include_graphics('./Stats506/Python_pics/CI.png')
 ```
 
