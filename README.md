@@ -2,4 +2,6 @@
 
 This repository holds the original Bookdown materials for Israel Diego’s projects and coursework. [Browse the current coursework archive](https://israeldi.github.io/coursework/) or [read the STATS 506 group’s Monte Carlo portfolio simulation tutorial](https://israeldi.github.io/coursework/Stats506/Final_Project/finalProject.html).
 
+Read the [published Projects and Coursework eBook](https://israeldi.github.io/bookdown/_book/). The [Monte Carlo reading guide](https://israeldi.github.io/projects/monte-carlo-bookdown-guide/) links to the R, MATLAB, and Python examples, the original R Markdown, and the historical input data.
+
 This is a minimal example of a book based on R Markdown and **bookdown** (https://github.com/rstudio/bookdown). Please see the page "Get Started" at https://bookdown.org/ for how to compile this example.
