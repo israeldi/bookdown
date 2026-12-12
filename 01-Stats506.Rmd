@@ -9,6 +9,8 @@ use_python('/Users/shuoranli/Documents/PycharmProjects/Group_project_506/venv/bi
 use_virtualenv('r-reticulate')
 ```
 
+The companion [Monte Carlo portfolio simulation reading guide](https://israeldi.github.io/projects/monte-carlo-bookdown-guide/) points to the historical dataset, the R, MATLAB, and Python implementations, and the assumptions to check alongside the results.
+
 ## Monte Carlo Introduction
 
 The purpose of this tutorial is to demonstrate Monte Carlo Simulation in Matlab, 
