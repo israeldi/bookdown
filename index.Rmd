@@ -22,6 +22,8 @@ description: "This online ebook contains files to my projects and course work."
 ---
 # Personal Info
 
+For more worked examples, [browse free Python and R lessons](https://israeldi.github.io/portfolio-release-feed/learning/) or [subscribe in a feed reader](https://israeldi.github.io/portfolio-release-feed/learning.xml).
+
 ## Contact:
 
 Mail: israeldi@umich.edu

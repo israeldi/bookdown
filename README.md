@@ -4,4 +4,6 @@ This repository holds the original Bookdown materials for Israel Diego’s proje
 
 Read the [published Projects and Coursework eBook](https://israeldi.github.io/bookdown/_book/). The [Monte Carlo reading guide](https://israeldi.github.io/projects/monte-carlo-bookdown-guide/) links to the R, MATLAB, and Python examples, the original R Markdown, and the historical input data.
 
+For more worked examples, [browse free Python and R lessons](https://israeldi.github.io/portfolio-release-feed/learning/) or [subscribe in a feed reader](https://israeldi.github.io/portfolio-release-feed/learning.xml).
+
 This is a minimal example of a book based on R Markdown and **bookdown** (https://github.com/rstudio/bookdown). Please see the page "Get Started" at https://bookdown.org/ for how to compile this example.
