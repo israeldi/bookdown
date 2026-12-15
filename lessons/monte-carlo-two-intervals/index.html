@@ -19,6 +19,8 @@ fieldset{border:0;margin:0;padding:0;min-width:0}legend{font-weight:720;font-siz
 .bar{height:100%;border-radius:.22rem;background:var(--jade)}.mean .bar{background:var(--copper)}.ticks{display:flex;justify-content:space-between;color:var(--muted);font-size:.77rem;margin:.22rem 0}
 .note{color:var(--muted);font-size:.91rem;margin:1rem 0 0}.explain{display:grid;grid-template-columns:1fr 1fr;gap:1.9rem;margin:2rem 0 0}.explain p{margin:.7rem 0;color:var(--muted)}a{color:#175948;text-underline-offset:.22em}
 @media(max-width:650px){.explain{grid-template-columns:1fr;gap:.9rem}.lab{border-radius:.85rem}}
+.clip{display:grid;grid-template-columns:1fr minmax(11rem,19rem);gap:1.75rem;align-items:start;border-top:1px solid var(--rule);padding-top:1.6rem;margin-top:1.7rem}.clip video{width:100%;display:block;background:var(--ink);border-radius:.75rem}
+@media(max-width:650px){.clip{grid-template-columns:1fr;gap:.85rem}.clip video{max-width:18rem}}
 </style>
 </head>
 <body>
@@ -62,6 +64,16 @@ fieldset{border:0;margin:0;padding:0;min-width:0}legend{font-weight:720;font-siz
 <p><a href="https://israeldi.github.io/bookdown/_book/monte-carlo-simulation-of-stock-portfolio-in-r-matlab-and-python.html">Read the original stock simulation tutorial</a> · <a href="https://openstax.org/books/principles-data-science/pages/4-1-statistical-inference-and-confidence-intervals">Review the confidence interval formula</a></p>
 </section>
 </div>
+<section class="clip" aria-labelledby="clip-title">
+<div>
+<h2 id="clip-title">Watch the intervals change</h2>
+<p>The 17-second silent clip compares 100 and 10,000 draws. The middle 95% of outcomes remains about 31 percentage points wide. The confidence interval for the mean shrinks from about 3.14 to 0.31 percentage points.</p>
+</div>
+<video controls playsinline preload="none" poster="monte-carlo-intervals-vertical.jpg" aria-label="Silent animation showing the widths of two simulation intervals">
+<source src="monte-carlo-intervals-vertical.mp4" type="video/mp4">
+<a href="monte-carlo-intervals-vertical.mp4">Open the silent clip</a>
+</video>
+</section>
 </main>
 <script type="application/json" id="data">{"100":{"outcome_low":-14.352371485152862,"outcome_high":16.044070081671975,"mean_low":-2.246596251236405,"mean_high":0.8893461240276808},"1000":{"outcome_low":-15.391614572111553,"outcome_high":15.165686547179178,"mean_low":-0.49926855194730213,"mean_high":0.4924034997399962},"10000":{"outcome_low":-15.839755281553199,"outcome_high":15.207956166051577,"mean_low":-0.39160547768184073,"mean_high":-0.07801124015543215}}</script>
 <script>
