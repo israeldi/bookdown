@@ -304,6 +304,8 @@ low expected portfolio returns.
 
 These simulations model possible future returns under the chapter’s assumptions. To calculate volatility from observed price changes, try the [free Python exercise on realized volatility](https://israeldi.github.io/quantitative-finance-masterclass/) and compare estimates from three sampling intervals.
 
+Compare the middle 95% of individual simulated returns with the confidence interval for the mean in this [interactive Monte Carlo exercise](https://israeldi.github.io/bookdown/lessons/monte-carlo-two-intervals/).
+
 ## Note
 Statistics we get using three different languages are slightly different, because in our simulation 
 process, we have generated random numbers and these numbers cannot be exactly identical.

@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Does more Monte Carlo simulation make the range narrower?</title>
+<meta name="description" content="Change the number of simulated stock returns and compare the range of outcomes with the confidence interval for the simulated mean.">
+<link rel="canonical" href="https://israeldi.github.io/bookdown/lessons/monte-carlo-two-intervals/">
+<style>
+:root{color-scheme:light;--bg:#f3f5ef;--panel:#fffef9;--ink:#182b2b;--muted:#415559;--jade:#16695b;--copper:#9f4226;--rule:#cbd9d0}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.6 system-ui,sans-serif}.page{margin:auto;width:min(calc(100% - 2.15rem),67rem);padding:clamp(2.2rem,6vw,4.8rem) 0}
+h1,h2{font-family:Georgia,serif;line-height:1.03;letter-spacing:-.04em;margin:0}h1{font-size:clamp(2.75rem,7.15vw,5.5rem);max-width:15ch}h2{font-size:clamp(1.5rem,3.6vw,2.05rem)}
+.lede{font-size:clamp(1.05rem,2vw,1.22rem);max-width:45rem;color:var(--muted);margin:1.13rem 0 1.9rem}.lab{padding:clamp(1rem,3.8vw,2.45rem);border:1px solid var(--rule);border-radius:1.25rem;background:var(--panel)}
+fieldset{border:0;margin:0;padding:0;min-width:0}legend{font-weight:720;font-size:.88rem;margin-bottom:.55rem;padding:0}.options{display:flex;flex-wrap:wrap;gap:.42rem}.options label{position:relative}.options input{position:absolute;opacity:0;inset:0;min-width:100%;height:100%;margin:0;cursor:pointer}
+.options span{display:block;border:1px solid #718882;border-radius:.45rem;padding:.45rem .85rem;font-weight:700}.options input:checked+span{background:var(--ink);color:white;border-color:var(--ink)}
+.options input:focus-visible+span,a:focus-visible{outline:3px solid #b25124;outline-offset:4px}.metrics{margin:1.25rem 0 0;border-top:1px solid var(--rule)}
+.metric{margin:.98rem 0 1.3rem}.metric h2{margin:0}.metric p{margin:.35rem 0}.figure{font-variant-numeric:tabular-nums;font-weight:710}
+.track{border-radius:.24rem;height:.85rem;background:repeating-linear-gradient(90deg,#e7ede8 0,#e7ede8 calc(25% - 1px),#c1d0c5 calc(25% - 1px),#c1d0c5 25%);position:relative;overflow:hidden}
+.bar{height:100%;border-radius:.22rem;background:var(--jade)}.mean .bar{background:var(--copper)}.ticks{display:flex;justify-content:space-between;color:var(--muted);font-size:.77rem;margin:.22rem 0}
+.note{color:var(--muted);font-size:.91rem;margin:1rem 0 0}.explain{display:grid;grid-template-columns:1fr 1fr;gap:1.9rem;margin:2rem 0 0}.explain p{margin:.7rem 0;color:var(--muted)}a{color:#175948;text-underline-offset:.22em}
+@media(max-width:650px){.explain{grid-template-columns:1fr;gap:.9rem}.lab{border-radius:.85rem}}
+</style>
+</head>
+<body>
+<main class="page">
+<header>
+<h1>Does more simulation narrow the range?</h1>
+<p class="lede">A Monte Carlo model can estimate its average more precisely without changing how widely individual returns vary. Change the number of draws to see both intervals side by side.</p>
+</header>
+<section class="lab" aria-label="Compare the two simulated intervals">
+<fieldset id="controls" hidden>
+<legend>Number of simulated 30-day returns</legend>
+<div class="options">
+<label><input type="radio" name="draws" value="100" checked><span>100</span></label>
+<label><input type="radio" name="draws" value="1000"><span>1,000</span></label>
+<label><input type="radio" name="draws" value="10000"><span>10,000</span></label>
+</div>
+</fieldset>
+<div class="metrics" aria-live="polite">
+<section class="metric">
+<h2>Middle 95% of outcomes</h2>
+<p id="outcome" class="figure">-14.35% to 16.04% · 30.40 percentage points wide</p>
+<div class="track" aria-hidden="true"><div class="bar" id="outcome-bar" style="width:75.9911039171%"></div></div>
+</section>
+<section class="metric mean">
+<h2>95% confidence interval for the mean</h2>
+<p id="average" class="figure">-2.25% to 0.89% · 3.14 percentage points wide</p>
+<div class="track" aria-hidden="true"><div class="bar" id="mean-bar" style="width:7.8398559382%"></div></div>
+</section>
+</div>
+<div class="ticks" aria-hidden="true"><span>0</span><span>10</span><span>20</span><span>30</span><span>40</span></div>
+<p class="note">Bar lengths show interval width in percentage points on the same scale. The example draws from a fixed fictional normal model with mean 0% and standard deviation 8 percentage points. Each sample reuses the earlier draws.</p>
+</section>
+<div class="explain">
+<section>
+<h2>Read each range</h2>
+<p>The teal bar spans the sample’s 2.5th and 97.5th percentiles. The orange bar uses the known model standard deviation and the standard error of the mean. A hundred times as many draws makes this confidence interval ten times narrower.</p>
+</section>
+<section>
+<h2>Run the example</h2>
+<p><a href="simulate.py" download>Download the Python script</a> to reproduce all three settings from the fixed seed.</p>
+<p><a href="https://israeldi.github.io/bookdown/_book/monte-carlo-simulation-of-stock-portfolio-in-r-matlab-and-python.html">Read the original stock simulation tutorial</a> · <a href="https://openstax.org/books/principles-data-science/pages/4-1-statistical-inference-and-confidence-intervals">Review the confidence interval formula</a></p>
+</section>
+</div>
+</main>
+<script type="application/json" id="data">{"100":{"outcome_low":-14.352371485152862,"outcome_high":16.044070081671975,"mean_low":-2.246596251236405,"mean_high":0.8893461240276808},"1000":{"outcome_low":-15.391614572111553,"outcome_high":15.165686547179178,"mean_low":-0.49926855194730213,"mean_high":0.4924034997399962},"10000":{"outcome_low":-15.839755281553199,"outcome_high":15.207956166051577,"mean_low":-0.39160547768184073,"mean_high":-0.07801124015543215}}</script>
+<script>
+const controls = document.getElementById('controls');
+const data = JSON.parse(document.getElementById('data').textContent);
+const formatter = new Intl.NumberFormat('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+function show(textId, barId, low, high) {
+    const width = high - low;
+    document.getElementById(textId).textContent = formatter.format(low) + '% to ' + formatter.format(high) +
+       '% · ' + formatter.format(width) + ' percentage points wide';
+    document.getElementById(barId).style.width = (width / 40 * 100) + '%';
+}
+function draw() {
+    const sample = data[controls.querySelector('input:checked').value];
+    show('outcome', 'outcome-bar', sample.outcome_low, sample.outcome_high);
+    show('average', 'mean-bar', sample.mean_low, sample.mean_high);
+}
+controls.addEventListener('change', draw);
+controls.hidden = false;
+</script>
+</body>
+</html>
