@@ -10,6 +10,8 @@ For a separate [free Python exercise on realized volatility](https://israeldi.gi
 
 Compare the middle 95% of individual simulated returns with the confidence interval for the mean in this [interactive Monte Carlo exercise](https://israeldi.github.io/bookdown/lessons/monte-carlo-two-intervals/).
 
+[Browse the interactive portfolio lessons](https://israeldi.github.io/bookdown/lessons/).
+
 For more worked examples, [browse free Python and R lessons](https://israeldi.github.io/portfolio-release-feed/learning/) or [subscribe in a feed reader](https://israeldi.github.io/portfolio-release-feed/learning.xml).
 
 This is a minimal example of a book based on R Markdown and **bookdown** (https://github.com/rstudio/bookdown). Please see the page "Get Started" at https://bookdown.org/ for how to compile this example.

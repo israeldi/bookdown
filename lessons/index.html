@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Interactive statistics and portfolio lessons | Israel Diego</title>
+<meta name="description" content="Compare a Monte Carlo outcome range with a confidence interval, or see how daily rebalancing changes a fictional two-asset portfolio.">
+<link rel="canonical" href="https://israeldi.github.io/bookdown/lessons/">
+<link rel="alternate" type="application/atom+xml" title="Free learning lessons" href="https://israeldi.github.io/portfolio-release-feed/learning.xml">
+<style>
+:root{color-scheme:light;--paper:#f0f3eb;--ink:#1c3430;--text:#405752;--accent:#126453;--line:#bacbc0}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.58 system-ui,sans-serif}.wrap{width:min(calc(100% - 2rem),61rem);margin:auto}.top{border-bottom:1px solid var(--line);padding:.72rem 0}.top a{font-weight:700}main{padding:clamp(2.1rem,7vw,4.5rem) 0}
+h1,h2{font-family:Georgia,serif;line-height:1.12;letter-spacing:-.035em;margin:0}h1{font-size:clamp(3rem,8vw,5.8rem);max-width:12ch}h2{font-size:clamp(1.7rem,3vw,2.3rem)}p{margin:.7rem 0;color:var(--text)}header p{font-size:clamp(1rem,2.1vw,1.18rem);max-width:43ch;margin:1.1rem 0 1.75rem}
+.lessons{display:grid;grid-template-columns:1fr 1fr;gap:1.1rem}article{padding:clamp(1rem,3vw,1.55rem);background:#fffef9;border:1px solid var(--line);border-top:.26rem solid var(--accent);border-radius:.7rem;display:flex;flex-direction:column}article p{margin:.75rem 0 1rem;flex:1}
+.action{align-self:flex-start;padding:.54rem .78rem;border:1px solid var(--accent);border-radius:.4rem;font-weight:700;text-decoration:none}.action:hover{background:#dcebe0}a{color:var(--accent);text-underline-offset:.17em}a:focus-visible{outline:3px solid #98552c;outline-offset:4px}
+.links{display:flex;flex-wrap:wrap;gap:.45rem 1.3rem;border-top:1px solid var(--line);margin-top:1.6rem;padding-top:1rem}.links a{min-height:2rem;display:inline-flex;align-items:center}
+@media(max-width:620px){.lessons{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="top"><nav class="wrap"><a href="../_book/">Projects and coursework</a></nav></div>
+<main class="wrap">
+<header>
+<h1>Interactive portfolio lessons</h1>
+<p>Change an assumption and watch the result change. Both examples use fictional inputs and run in your browser.</p>
+</header>
+<div class="lessons">
+<article>
+<h2>Two Monte Carlo intervals</h2>
+<p>Compare individual simulated returns with how precisely the simulation estimates their average. Choose 100, 1,000, or 10,000 draws.</p>
+<a class="action" href="monte-carlo-two-intervals/">Compare interval widths</a>
+</article>
+<article>
+<h2>Daily rebalancing and buy-and-hold</h2>
+<p>Enter four returns for two hypothetical assets and compare how the strategies change the portfolio’s value and weights.</p>
+<a class="action" href="portfolio-rebalancing/">Open the rebalancing worksheet</a>
+</article>
+</div>
+<nav class="links" aria-label="Related tutorials and updates">
+<a href="../_book/monte-carlo-simulation-of-stock-portfolio-in-r-matlab-and-python.html">Read the original Monte Carlo tutorial</a>
+<a href="https://israeldi.github.io/portfolio-release-feed/learning/">Follow new free lessons</a>
+</nav>
+</main>
+</body>
+</html>
