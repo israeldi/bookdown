@@ -38,6 +38,8 @@ Thus our portfolio returns for each Monte Carlo trial $m$ become the inner
 product between the 30-day returns and our vector of portfolio weights $w$, 
 $$P_m = w \cdot \hat R_{30} $$.
 
+**Check the covariance calculation.** For a single period with fixed weights, the model gives portfolio variance $w^\mathsf{T} \Sigma w$. The [runnable two-asset example](https://github.com/israeldi/israeldi/blob/main/monte-carlo-correlation/README.md) changes only asset correlation and compares simulated and theoretical standard deviations. Use the one-day result to check the simulator before interpreting the compounded 30-day paths in this chapter.
+
 ## Dataset Summary
 
 We use adjusted-close stock prices for Apple, Google, and Facebook from November 14th, 2017 - November 14th, 2018. Historical stock price data can be found on Yahoo 
