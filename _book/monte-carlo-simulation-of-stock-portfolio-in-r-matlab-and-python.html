@@ -201,6 +201,7 @@ can be formulated as, <span class="math display">\[\hat R_{30} = \prod_{t=1}^{30
 product between the 30-day returns and our vector of portfolio weights <span class="math inline">\(w\)</span>,
 <span class="math display">\[P_m = w \cdot \hat R_{30} \]</span>.</p>
 <p><strong>Check the covariance calculation.</strong> For a single period with fixed weights, the model gives portfolio variance <span class="math inline">\(w^\mathsf{T} \Sigma w\)</span>. The <a href="https://github.com/israeldi/israeldi/blob/main/monte-carlo-correlation/README.md">runnable two-asset example</a> changes only asset correlation and compares simulated and theoretical standard deviations. Use the one-day result to check the simulator before interpreting the compounded 30-day paths in this chapter.</p>
+<p><strong>Compare the order of compounding and weighting.</strong> Use this <a href="https://israeldi.github.io/bookdown/lessons/portfolio-rebalancing/">two-day portfolio worksheet</a> to compare fixed daily weights with buy-and-hold using the same fictional returns.</p>
 </div>
 <div id="dataset-summary" class="section level2">
 <h2><span class="header-section-number">2.2</span> Dataset Summary</h2>

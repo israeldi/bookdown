@@ -6,6 +6,8 @@ Read the [published Projects and Coursework eBook](https://israeldi.github.io/bo
 
 For a separate [free Python exercise on realized volatility](https://israeldi.github.io/quantitative-finance-masterclass/), compare 15-, 30-, and 60-minute observations of the same fictional price paths. The example includes runnable Python code and explains how the sampling interval changes the estimate.
 
+[Compare daily rebalancing and buy-and-hold](https://israeldi.github.io/bookdown/lessons/portfolio-rebalancing/) in a fictional two-asset worksheet. [Follow worksheet updates in an Atom reader](https://github.com/israeldi/bookdown/commits/master/lessons/portfolio-rebalancing.atom).
+
 For more worked examples, [browse free Python and R lessons](https://israeldi.github.io/portfolio-release-feed/learning/) or [subscribe in a feed reader](https://israeldi.github.io/portfolio-release-feed/learning.xml).
 
 This is a minimal example of a book based on R Markdown and **bookdown** (https://github.com/rstudio/bookdown). Please see the page "Get Started" at https://bookdown.org/ for how to compile this example.
