@@ -9,6 +9,10 @@ use_python('/Users/shuoranli/Documents/PycharmProjects/Group_project_506/venv/bi
 use_virtualenv('r-reticulate')
 ```
 
+This worked example simulates 30-day returns for an equally weighted portfolio of three stocks. It uses historical adjusted closing prices to estimate daily returns and how the stocks move together.
+
+Start with the [dataset](#dataset-summary), choose an [R, MATLAB, or Python implementation](#languages), and compare the [simulation results](#results).
+
 The companion [Monte Carlo portfolio simulation reading guide](https://israeldi.github.io/projects/monte-carlo-bookdown-guide/) points to the historical dataset, the R, MATLAB, and Python implementations, and the assumptions to check alongside the results.
 
 ## Monte Carlo Introduction
