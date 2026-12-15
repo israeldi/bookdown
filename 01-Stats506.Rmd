@@ -300,6 +300,8 @@ stock returns are typically fat-tailed and not normally distributed. However, ba
 Monte Carlo Study, we do not suggest investing in this portfolio based on the 
 low expected portfolio returns. 
 
+These simulations model possible future returns under the chapter’s assumptions. To calculate volatility from observed price changes, try the [free Python exercise on realized volatility](https://israeldi.github.io/quantitative-finance-masterclass/) and compare estimates from three sampling intervals.
+
 ## Note
 Statistics we get using three different languages are slightly different, because in our simulation 
 process, we have generated random numbers and these numbers cannot be exactly identical.
